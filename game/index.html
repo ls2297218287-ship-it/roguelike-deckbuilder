@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Sigil — Roguelike Deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="embers"></canvas>
+<div class="vignette"></div>
+<div id="app">
+  <header id="hud">
+    <div class="brand"><span class="brand-sigil">◆</span> EMBER SIGIL</div>
+    <div class="hud-stats">
+      <span class="stat" title="Health">♥ <b id="hud-hp">72/72</b></span>
+      <span class="stat" title="Gold">◉ <b id="hud-gold">99</b></span>
+      <span class="stat" title="Floor">▦ Floor <b id="hud-floor">–/10</b></span>
+      <span class="stat" title="Deck size">▤ Deck <b id="hud-deck">10</b></span>
+      <span class="stat" title="Relics">✦ <b id="hud-relics">0</b></span>
+      <span class="stat" title="Score">★ <b id="hud-score">0</b></span>
+      <span class="stat" title="Run timer">◷ <b id="hud-time">0:00.0</b></span>
+    </div>
+    <div class="hud-btns">
+      <button id="btn-deck" class="ghost" title="View deck (D)">Deck</button>
+      <button id="btn-mute" class="ghost" title="Mute (M)">♪</button>
+      <button id="btn-restart" class="ghost" title="Restart run (R)">↻</button>
+    </div>
+  </header>
+  <main id="stage"></main>
+  <footer id="hint">Mouse: click cards &amp; choices &nbsp;·&nbsp; Keys: <b>1–9</b> play card · <b>E</b> end turn · <b>D</b> deck · <b>M</b> mute · <b>R</b> restart</footer>
+</div>
+<div id="overlay" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script src="game.js"></script>
+</body>
+</html>
